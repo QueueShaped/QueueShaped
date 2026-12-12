@@ -14,9 +14,10 @@ Some notable repositories and contributions:
 - **Specializations**: Machine learning, distributed & durable systems
 
 ## 💼 Employment History
+- **Datadog**
+  - Frontier engineering
 - **Adaptive ML**
-  - Implemented a Model Checkpointing system in the platform
-  - Cut 3 orders of magnitude in # of DB queries in the platform
+  - Product Engineering
 - **Amazon Web Services (AWS)**  
   - AWS/Lambda
     - Wrote [durable functions SDK for Python](https://github.com/aws/aws-durable-execution-sdk-python)
