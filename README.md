@@ -3,10 +3,9 @@
 Welcome to my corner of GitHub! Here's a bit about me:
 
 ## 🔭 Projects I’ve Worked On
-Some notable repositories and contributions:  
+Some notable public repositories and contributions:  
 - [AWS Durable SDK for Python](https://github.com/aws/aws-durable-execution-sdk-python)
 - [AWS Lambda Runtime Interface Client for Rust](https://github.com/aws/aws-lambda-rust-runtime)
-- [Clippy](https://github.com/rust-lang/rust-clippy)
 
 ## 🛠 Skills and Expertise
 - **Programming Languages**: Rust, Python, Java
